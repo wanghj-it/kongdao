@@ -1,0 +1,17 @@
+# Trae 工作目录（含本地配置、备份）
+.trae/
+
+# 截图和验证输出
+.screenshots/
+*.png
+*.jpg
+
+# IDE 配置
+.vscode/
+.idea/
+
+# 临时文件
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
