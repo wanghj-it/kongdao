@@ -4,7 +4,10 @@
 
 一个单文件 HTML 的治愈系浮岛小站。动漫风格、昼夜四季、种子成长、图鉴收集、天气特效，零依赖零安装。
 
-**在线体验**：[https://37luhfxcncpqwxhxg5i.traesite.cn](https://37luhfxcncpqwxhxg5i.traesite.cn)
+**在线体验**
+
+- GitHub Pages：https://wanghj-it.github.io/kongdao/
+- 备用地址：https://37luhfxcncpqwxhxg5i.traesite.cn
 
 ---
 
